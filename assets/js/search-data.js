@@ -90,6 +90,9 @@ ninja.data = [{
           section: "News",},{id: "news-gave-an-invited-talk-on-trustworthy-and-adaptive-generalist-robot-policies-at-the-smart-group-at-saxion-university",
           title: 'Gave an invited talk on Trustworthy and Adaptive Generalist Robot Policies at the...',
           description: "",
+          section: "News",},{id: "news-two-papers-have-been-accepted-to-iclr-2027",
+          title: 'Two papers have been accepted to ICLR 2027!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
